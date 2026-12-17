@@ -1,0 +1,123 @@
+
+.etm-report-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.etm-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.etm-card h3 {
+    font-size: 15px;
+    color: #64748b;
+}
+
+.etm-card h2 {
+    font-size: 28px;
+    color: #1e293b;
+}
+
+@media(max-width: 900px) {
+    .etm-report-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .etm-report-cards {
+        grid-template-columns: 1fr;
+    }
+}
+/* Employee Reports */
+
+.etm-reports {
+    padding: 20px;
+    background: #f5f7fb;
+}
+
+.etm-reports h1 {
+    font-size: 26px;
+    color: #1d2327;
+    margin-bottom: 25px;
+}
+
+.etm-report-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.etm-report-card {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.etm-report-card h3 {
+    font-size: 14px;
+    color: #646970;
+    margin: 0 0 12px;
+}
+
+.etm-report-card .etm-number {
+    font-size: 28px;
+    font-weight: 700;
+    color: #2271b1;
+}
+
+.etm-report-section {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.etm-report-section h2 {
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.etm-report-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.etm-report-table th,
+.etm-report-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.etm-report-table th {
+    background: #f1f5f9;
+    font-weight: 600;
+}
+
+.etm-report-table tr:hover {
+    background: #f9fafb;
+}
+
+@media (max-width: 1024px) {
+    .etm-report-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .etm-report-cards {
+        grid-template-columns: 1fr;
+    }
+}

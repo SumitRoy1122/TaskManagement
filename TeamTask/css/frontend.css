@@ -1,0 +1,80 @@
+
+.etm-my-reports {
+    padding: 25px 0;
+}
+
+.etm-my-reports .etm-report-card {
+    height: 100%;
+    border: 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.etm-my-reports .etm-report-card h6 {
+    color: #6c757d;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.etm-my-reports .etm-report-card h3 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.etm-my-reports .card {
+    border-radius: 10px;
+}
+
+.etm-my-reports .card-header {
+    padding: 16px;
+}
+
+.etm-my-reports canvas {
+    max-width: 100%;
+}
+
+.etm-my-reports .progress {
+    border-radius: 10px;
+}
+
+.etm-my-tasks {
+    padding: 25px 0;
+}
+
+.etm-my-tasks .etm-stat-card {
+    border: 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    height: 100%;
+}
+
+.etm-my-tasks .etm-stat-card h6 {
+    color: #6c757d;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.etm-my-tasks .etm-stat-card h3 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.etm-my-tasks .card {
+    border-radius: 10px;
+}
+
+.etm-my-tasks .table th {
+    white-space: nowrap;
+    font-size: 13px;
+    background: #f8f9fa;
+}
+
+.etm-my-tasks .table td {
+    font-size: 14px;
+}
+
+.etm-my-tasks .badge {
+    padding: 7px 10px;
+    font-weight: 500;
+}
